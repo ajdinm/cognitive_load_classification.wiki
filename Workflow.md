@@ -28,5 +28,5 @@ In this section we describe two way of training methods. First, we describe how 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.3. Fill in the scenarios you want to use at line 12, you can choose between HE, SW, CR, two of them or all three. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.4. The result is presented in plots. Also, a result table is available see in form of the `Result `variable.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.4. The result is presented in plots. Also, a result table is available in form of the `Result `variable.
 
