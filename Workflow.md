@@ -30,3 +30,10 @@ In this section we describe two way of training methods. First, we describe how 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.4. The result is presented in plots. Also, a result table is available in form of the `Result `variable.
 
+#### 2.2. Manually implemented SVM
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1. Open [SVM_GroupB.m](https://github.com/ajdinm/cognitive_load_classification/blob/master/src/SVM_GroupB.m).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 6 parameters that can be changed between line 4 and 11. They are `k`for k-fold, `PortionToHoldOut` for hold out validation, whether or not the implemented SVM should also run, etc. A detail description can be found in the code. Also, remember to enter the scenarios at line 9, you can choose between HE, SW, CR, two of them or all three. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3. The result is presented with a plot as well as in the tables `ImplResult` and `OptimisedResult`.
+
