@@ -40,7 +40,7 @@ In this section we describe two way of training methods. First, we describe how 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nrOfFeat` the number of features the sequential feature selection should return
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`CritInclude` set the threshold for the features that are selected, 85% is used to 
-obtain the result we used
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;obtain the result we used
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PortionToHoldOut` for hold out validation, 
 
