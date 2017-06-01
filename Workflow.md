@@ -33,7 +33,7 @@ In this section we describe two way of training methods. First, we describe how 
 #### 2.2. Manually implemented SVM
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1. Open [SVM_GroupB.m](https://github.com/ajdinm/cognitive_load_classification/blob/master/src/SVM_GroupB.m).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 6 parameters that can be changed between line 4 and 11. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 7 parameters that can be changed between line 4 and 10. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`k`for k-fold used in optimisation and feature selection
 
