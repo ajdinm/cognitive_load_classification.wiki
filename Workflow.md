@@ -37,21 +37,18 @@ In this section we describe two way of training methods. First, we describe how 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`k`for k-fold used in optimisation and feature selection
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'nrOfFeat' the number of features the sequential feature selection should return
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nrOfFeat` the number of features the sequential feature selection should return
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'CritInclude' set the threshold for the features that are selected, 85% is used to 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`CritInclude` set the threshold for the features that are selected, 85% is used to 
 obtain the result we used
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PortionToHoldOut` for hold out validation, 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'FeatSel' set to true to use feature selection (Can't use it if FeatChoice=2)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`FeatSel` set to true to use feature selection (Can't use it if FeatChoice=2)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`RunBasicSVM`  set to true to run the script with the basic implemented SVM as well
 
-
-
-
-'RunBasicSVM'  set to true to run the script with the basic implemented SVM as well
-'FeatChoice' 1=only physological signals, 2= only vehicle signals, else all signals, if only physological signals or only vehicle signals are choosen, only the individual scenarios will be included. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`FeatChoice` 1=only physological signals, 2= only vehicle signals, else all signals, if only physological signals or only vehicle signals are choosen, only the individual scenarios will be included. 
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3. The result is presented with a plot as well as in the tables `ImplResult` and `OptimisedResult`.
