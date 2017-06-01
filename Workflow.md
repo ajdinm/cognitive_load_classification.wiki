@@ -34,10 +34,16 @@ In this section we describe two way of training methods. First, we describe how 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1. Open [SVM_GroupB.m](https://github.com/ajdinm/cognitive_load_classification/blob/master/src/SVM_GroupB.m).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 6 parameters that can be changed between line 4 and 11. 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`k`for k-fold used in optimisation and feature selection
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'nrOfFeat' the number of features the sequential feature selection should return
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'CritInclude' set the threshold for the features that are selected, 85% is used to obtain the result we used
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'CritInclude' set the threshold for the features that are selected, 85% is used to 
+obtain the result we used
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PortionToHoldOut` for hold out validation, 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'FeatSel' set to true to use feature selection (Can't use it if FeatChoice=2)
 
 
