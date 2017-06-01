@@ -33,7 +33,17 @@ In this section we describe two way of training methods. First, we describe how 
 #### 2.2. Manually implemented SVM
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1. Open [SVM_GroupB.m](https://github.com/ajdinm/cognitive_load_classification/blob/master/src/SVM_GroupB.m).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 6 parameters that can be changed between line 4 and 11. They are `k`for k-fold, `PortionToHoldOut` for hold out validation, whether or not the implemented SVM should also run, etc. A detail description can be found in the code. Also, remember to enter the scenarios at line 9, you can choose between HE, SW, CR, two of them or all three. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 There are 6 parameters that can be changed between line 4 and 11. They are `k`for k-fold used in optimisation and feature selection
+'nrOfFeat' the number of features the sequential feature selection should return
+'CritInclude' set the threshold for the features that are selected, 85% is used to obtain the result we used
+`PortionToHoldOut` for hold out validation, 
+'FeatSel' set to true to use feature selection (Can't use it if FeatChoice=2)
+'RunBasicSVM'  set to true to run the script with the basic implemented SVM as well
+'FeatChoice' 1=only physological signals, 2= only vehicle signals, else all signals, if only physological signals or only vehicle signals are choosen, only the individual scenarios will be included. 
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3. The result is presented with a plot as well as in the tables `ImplResult` and `OptimisedResult`.
+
+
+Due to inconsistency in the results the classification script might need to run a couple of times in order to obtain the presented results.
 
